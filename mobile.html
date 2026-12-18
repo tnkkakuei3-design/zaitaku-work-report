@@ -13,7 +13,11 @@
 <main><iframe width="390" height="844" title="在宅WORKの検証ページ" src="./index.html"></iframe></main>
 <script>
 const frame=document.querySelector('iframe'),choices=[...document.querySelectorAll('button')];
-if(new URL(location.href).searchParams.has('screen')){
+const params = new URL(location.href).searchParams;
+if(params.has('line')){
+  frame.src = './line.html';
+  document.getElementById('back').href = './line.html';
+} else if(params.has('screen')){
   frame.src = './screens.html';
   document.getElementById('back').href = './screens.html';
 }

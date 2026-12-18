@@ -23,6 +23,15 @@
 
 3枚の比較表は同一媒体に掲載された別資料です。当該ドメインの保存版や当時の遷移記録は取得できていません。3位は記事の中の画像にも食い違いがあり、図柄が近い上部だけを再現しました。
 
+## LINEと通話の検証　2026年12月18日
+
+[登録後の記録](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html) では、番組の映像から読み取れる内容、佐賀県の女性への取材、逮捕・再逮捕の報道を分けて掲載しています。
+
+- [LINEの出品指示](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#messages) に出てくる「100点できました！」は相手が指定した返信例です。初版のPDF・PNGに載せた相手名は再確認できませんでした。
+- [通話履歴](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#calls) では、日付と長さの読める4件だけを集計。日付が見えない履歴は別欄に収録しています。
+- [保証料と送金](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#method) と [報道別の金額](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#amounts) には、各記述の根拠へのリンクがあります。出品指示と送金の前後関係は不明です。
+- [スマホ幅で見る](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html?line)
+
 ## 表示と資料
 
 [復元図をスマホ幅で表示](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html?screen)
