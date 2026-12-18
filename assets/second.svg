@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 729" width="720" height="1458" text-anchor="middle" font-weight="700" font-family="Arial,'Hiragino Sans','Noto Sans CJK JP','Yu Gothic',sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">2位・別の資料から推定した広告の配置</title>
+<desc id="desc">左に三色の輪、右にスマホを見る人物。下に黄、桃、緑の丸と別の見出し、緑色の登録欄。操作はできません。</desc>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbf8f1"/><stop offset="1" stop-color="#e6e4df"/></linearGradient>
+ <linearGradient id="hair"><stop stop-color="#604537"/><stop offset="1" stop-color="#372e31"/></linearGradient>
+ <linearGradient id="skin" x2=".65" y2="1"><stop stop-color="#ffe1c3"/><stop offset="1" stop-color="#efb491"/></linearGradient>
+ <linearGradient id="blouse"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7e9ed"/></linearGradient>
+ <pattern id="stripes" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#44853a"/><rect width="2" height="9" fill="#fff" opacity=".13"/></pattern>
+ <g id="leaf"><path d="M-9-3q-1-7 7-9-1 7-7 9M-8-5q7 1 8 7-6-1-8-7" fill="#e8bb4f"/></g>
+</defs>
+<rect width="360" height="729" fill="white"/>
+<rect width="360" height="415" fill="url(#wall)"/>
+<circle cx="276" cy="51" r="29" fill="url(#hair)"/><path d="M253 47q3-26 25-25-10 4-12 11l25-4q-28 10-27 28" fill="#81604d"/>
+<path d="M158 352l14-130q6-46 78-50l54-1q48 8 56 22v192Z" fill="url(#blouse)"/>
+<path d="M245 128l-9 50q28 37 82-5-25-1-20-51Z" fill="url(#skin)"/>
+<path d="M227 91c1-50 71-53 90-9l-5 50q-7 22-39 28-18 0-44-35Z" fill="url(#skin)"/>
+<path d="M220 132q-21-56 17-79 38-29 72 2 31 21 8 89 0-56-45-78-9 18-35 30 14-3 22-8l-31 24 1 38Z" fill="url(#hair)"/>
+<path d="M234 85q24-11 32-28m22 7q24 17 29 40" stroke="#896551" fill="none" stroke-width="3" stroke-linecap="round"/>
+<path d="M241 107q8 6 15 0m25-1q10 7 17-2" fill="none" stroke="#533c34" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M257 127q13 6 30-1-12 23-30 1" fill="#c46055"/><path d="M260 129q15 3 24-1-10 10-24 1" fill="white"/>
+<ellipse cx="245" cy="120" rx="10" ry="4" fill="#ea9384" opacity=".48"/><ellipse cx="297" cy="118" rx="10" ry="4" fill="#ea9384" opacity=".48"/>
+<path d="M180 289l48-55 19 23-36 65m142-37-51-55-22 23 44 82" fill="url(#skin)"/>
+<g transform="rotate(-5 260 220)"><rect x="234" y="182" height="89" width="58" rx="8" fill="#86b3cb" stroke="#75a8c6" stroke-width="1.4"/><g fill="#314759"><circle cx="244" cy="194" r="4.6"/><circle cx="254" cy="201" r="4.5"/><circle cx="244" cy="206" r="4.5"/></g></g>
+<path d="M216 254q-3-17 9-29l29-8q13 0 5 8l-19 8q32-3 16 8l-12 5q27 4 2 12l-14 10M305 247q0-13-10-23l-18-6q-11 0-3 8l12 7q-25-2-12 8l11 5q-21 7 12 14" fill="#f8c8a6"/>
+<g fill="none" stroke-width="15" opacity=".88"><circle cx="87" cy="108" r="66" stroke="#f2a498"/><circle cx="111" cy="91" r="74" stroke="#97d4bb"/><circle cx="130" cy="125" r="68" stroke="#ffeb83"/></g>
+<ellipse cx="111" cy="111" rx="91" ry="75" fill="white"/>
+<g transform="translate(38,43)">
+<path d="M-24-24q-12 31 24 30 28-1 23-28" stroke="#dfa934" stroke-width="2" fill="none"/>
+<use href="#leaf" transform="rotate(-12) translate(-18 -13)"/><use href="#leaf" transform="rotate(-33) translate(-11 -6)"/><use href="#leaf" transform="rotate(-66) translate(-9 -6)"/>
+<use href="#leaf" transform="scale(-1 1) rotate(-12) translate(-17 -14)"/><use href="#leaf" transform="scale(-1 1) rotate(-45) translate(-13 -7)"/>
+<g fill="#b6891c"><text y="-25" font-size="10">令和</text><text y="-5" font-size="21">初</text></g></g>
+<g fill="#11244b"><text x="110" y="85" font-size="22"><tspan fill="#d44d45">あなた</tspan>に</text><text x="111" y="120" font-size="32">ピッタリ</text><text x="113" y="158" font-size="33" fill="#0679b5"><tspan font-size="47">0</tspan>円副業</text></g>
+<g fill="#edaba5"><circle cx="14" cy="208" r="4"/><circle cx="40" cy="232" r="6"/></g><circle cx="26" cy="213" r="6" fill="#fcea75"/><circle cx="20" cy="227" r="3" fill="#7ac6ae"/>
+<g opacity=".9"><g fill="#ffeb86"><circle cx="63" cy="337" r="55"/><circle cx="63" cy="273" r="24"/></g><g fill="#f5afa9"><circle cx="180" cy="337" r="55"/><circle cx="180" cy="273" r="24"/></g><g fill="#8dd6bf"><circle cx="297" cy="337" r="55"/><circle cx="297" cy="273" r="24"/></g></g>
+<g fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"><circle cx="63" cy="274" r="18"/><path d="M63 260v14l10-7M282 259l15 11 15-11v23l-15 12-15-12Zm15 11v23M174 267l-5-10 11 2 10-2-5 10q25 22-5 22t-6-22Z"/></g>
+<text x="180" y="283" font-size="15" fill="white">¥</text>
+<g font-size="18" fill="#13264a" stroke="white" stroke-width="2.9" paint-order="stroke">
+<text x="63" y="326">1日5分</text><text x="180" y="326">即日報酬</text><text x="297" y="326">初心者◎</text>
+<text x="63" y="352" font-size="16">ノルマなし</text><text x="180" y="352" font-size="16">毎日2万円〜</text><text x="297" y="352" font-size="16">超かんたん</text></g>
+<rect y="413" width="360" height="228" fill="#f0ebe6"/><path d="M0 438l185-7-29 198H0" fill="#e6e2da"/>
+<path d="M0 556q6-40 52-46l43 41 5 77H0" fill="#fff"/>
+<circle cx="26" cy="458" r="24" fill="#47342b"/><path d="M33 498l-7 20 34 28 7-29q23 1 21-28l-13-32-48-7Z" fill="url(#skin)"/>
+<path d="M28 514q-13-36-5-52 26-35 61 9L56 463Q40 480 46 514Z" fill="url(#hair)"/>
+<path d="M107 439q104-20 233 1l-6 42q-118-19-221-2Z" fill="#eb5355"/>
+<text x="222" y="463" fill="white" font-size="17">「5分で2万円」の表示</text>
+<text x="210" y="510" fill="#177cb1" font-size="23" stroke="white" stroke-width="5" paint-order="stroke">「放置」を強調</text>
+<text x="213" y="546" fill="#b8434c" font-size="19" stroke="white" stroke-width="4" paint-order="stroke">当日の報酬をうたう</text>
+<path d="M108 561h226l-18 19 18 22H108Z" fill="#6bbfa8"/><text x="213" y="588" fill="#113c44" font-size="15">スマホでの副業を紹介</text>
+<path d="M0 622q43 17 87 0t86 0 88 0 99 0" stroke="#ffe578" stroke-width="10" fill="none"/>
+<rect x="28" width="304" y="651" height="42" rx="7" fill="url(#stripes)"/>
+<text x="180" y="677" fill="#fff" font-size="15">0円スタートの欄　／　無効</text>
+<rect y="703" width="360" height="26" fill="#24313d"/><text x="180" y="721" fill="#fff" font-size="11">検証用の推定図　｜　収益の裏付けなし</text>
+</svg>

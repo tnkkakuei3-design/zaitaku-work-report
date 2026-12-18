@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 546" width="720" height="1092" text-anchor="middle" font-weight="700" font-family="Arial,'Hiragino Sans','Noto Sans CJK JP','Yu Gothic',sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">3位・広告の図柄から推定した配置</title>
+<desc id="desc">左に人物、右にSTARTの文字、下に4色の欄。別の記事の異なる画像と混同しないためにここで止めています。</desc>
+<defs>
+<linearGradient id="wall" x2="1" y2=".6"><stop stop-color="#dddaba"/><stop offset=".46" stop-color="#fffef5"/><stop offset="1" stop-color="#eee9e0"/></linearGradient>
+<linearGradient id="face" x2="1" y2=".3"><stop stop-color="#e7a27f"/><stop offset="1" stop-color="#ffe6c5"/></linearGradient>
+<linearGradient id="hair" x1=".18" y1="1" x2=".86" y2=".1"><stop stop-color="#67483b"/><stop offset="1" stop-color="#a37750"/></linearGradient>
+<linearGradient id="cloth" x2=".87" y2="1"><stop stop-color="#eee7ef"/><stop offset="1" stop-color="#b5a3bf"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#faf9f6"/><rect width="2" height="8" fill="#e1e3e2"/></pattern>
+</defs>
+<rect width="360" height="546" fill="white"/>
+<rect width="360" height="360" fill="url(#wall)"/>
+<path d="M0 40Q70 53 80 11L31 1 0 4ZM90 0l24 76L190 0Z" fill="#f3eecc"/>
+<circle cx="338" cy="161" r="75" fill="white" opacity=".54"/>
+<path d="M143 247h217v113H143Z" fill="#d5ba78"/>
+<path d="M322 242h38l-8 83h-17Z" fill="#eab53b"/>
+<path d="M35 73C-5 63-7 142 3 166l-3 93 69-36 15-88Z" fill="url(#hair)"/>
+<path d="M33 146q8 24-11 51c-17 17-19 48-11 65 8-37 26-43 38-65" fill="#42302a"/>
+<path d="M0 243q19-42 76-40l63 10q69 0 77 76l16 71H0" fill="url(#cloth)"/>
+<path d="M48 176l-2 35 48 35 10-48Z" fill="url(#face)"/>
+<g transform="rotate(-18 85 129)">
+<path d="M28 140Q6 46 85 46q68 1 59 87l-8 56-43-53Z" fill="url(#hair)"/>
+<path d="M36 133Q29 62 94 64q47 3 43 73c-4 38-15 59-39 60-16-2-42-25-52-47Q27 150 29 135q1-10 7-2Z" fill="url(#face)"/>
+<path d="M32 135Q11 59 81 50q46-3 63 45c-13-5-25-18-33-26-14 27-60 38-63 73Z" fill="url(#hair)"/>
+<path d="M41 110q10-24 47-41M60 103q24-11 40-32" stroke="#c99e70" fill="none" stroke-width="4" stroke-linecap="round" opacity=".68"/>
+<g stroke="#604238" stroke-linecap="round" fill="none" stroke-width="2"><path d="M65 121q7-6 17-3m23-2q8-4 15 1"/><path d="M66 133q8-8 17-1m23-3q9-7 15 1"/></g>
+<g fill="#4b3527"><circle cx="78" cy="132" r="4"/><circle cx="116" cy="129" r="4"/></g>
+<path d="M97 135l4 10-5 3M85 163q11 6 23-4" fill="none" stroke="#b66555" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="66" cy="148" rx="13" ry="5" fill="#f4a48e" opacity=".7"/>
+</g>
+<path d="M144 252l6-65 44-54 10 8-26 63 4 69Z" fill="url(#face)"/>
+<g transform="rotate(-9 165 131)"><rect x="131" y="83" width="56" height="94" rx="9" stroke="#d2cfc1" stroke-width="2" fill="#fffefa"/><circle cx="143" cy="96" r="5" fill="#36373d"/><circle cx="143" cy="110" r="5" fill="#616771"/></g>
+<path d="M49 303l50-101c3-11 5-33 15-34l8-21q8-12 13-5l32-16q12-2 10 7l-24 17q45-21 21-4l-22 21 12-4q12 0 1 10l-33 28-15 105" fill="url(#face)"/>
+<path d="M19 60l-5 24 14-5 7 9 5-27 9 23 6-13 14 3-11-25" fill="#edc060"/><circle cx="39" cy="39" r="33" fill="#ee6c92"/><circle cx="39" cy="39" r="29" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="1.7 3"/>
+<text x="39" y="35" fill="white" font-size="10">年表示</text><text x="39" y="49" fill="white" font-size="10">不明</text>
+<g paint-order="stroke" stroke="white" stroke-width="4.5" stroke-linejoin="round">
+<g fill="#d34171" font-size="21"><text x="253" y="65">ほったらかしで</text><text x="253" y="93">サクッと稼げる！</text></g>
+<g fill="#2a91c5"><text x="246" y="159" font-size="25">初期費用<tspan font-size="45">0</tspan><tspan font-size="22">円で</tspan></text><text x="249" y="201" font-size="41">START!!</text></g>
+</g>
+<rect x="26" y="228" width="150" height="47" rx="24" fill="#f891ac"/><rect x="181" y="228" width="150" height="47" rx="24" fill="#61c8e2"/>
+<rect x="26" y="282" width="150" height="47" rx="24" fill="#f5a348"/><rect x="181" y="282" width="150" height="47" rx="24" fill="#8ac862"/>
+<path d="M49 245q6-9 12 0 6 6-12 17-18-11-12-17 6-9 12 0" fill="#ffe29a"/>
+<rect x="197" y="239" width="15" height="24" rx="2" fill="#e4eeed" stroke="#325269" stroke-width="2"/>
+<circle cx="50" cy="305" r="11" fill="white" stroke="#975729" stroke-width="1.5"/><path d="M50 297v8l6 1" fill="none" stroke="#975729" stroke-width="2"/>
+<text x="204" y="312" font-size="18" fill="#fff3ab">¥</text>
+<g font-size="17" fill="#fff" stroke-width="1.8" stroke="#273137" stroke-opacity=".3" paint-order="stroke"><text x="111" y="258">初心者OK!</text><text x="269" y="258">スマホだけ！</text><text x="111" y="312">当日報酬</text><text x="268" y="312">1日3万円!?</text></g>
+<rect y="360" width="360" height="12" fill="url(#hatch)"/>
+<text x="180" y="400" font-size="13" fill="#a23926">この下の構成は不明</text>
+<g font-size="13" font-weight="500" fill="#46545d"><text x="180" y="431">3位を示す記事には、別の人物と</text><text x="180" y="453">「1日10分」を載せた画像もあります。</text><text x="180" y="486">当時の遷移先は確定できません。</text></g>
+<rect y="520" width="360" height="26" fill="#24313d"/><text x="180" y="538" fill="#fff" font-size="11">検証用の推定図　｜　収益の裏付けなし</text>
+</svg>

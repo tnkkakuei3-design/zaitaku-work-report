@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 728" width="720" height="1456" text-anchor="middle" font-weight="700" font-family="Arial,'Hiragino Sans','Noto Sans CJK JP','Yu Gothic',sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">1位・別の資料から推定した広告の配置</title>
+<desc id="desc">家族と赤ちゃんの絵、桃色の背景、緑の案内欄。下段は別記事の手順の要約。登録機能なし。</desc>
+<defs>
+ <linearGradient id="peach" x2="1" y2="1"><stop stop-color="#ffaeb3"/><stop offset="1" stop-color="#ffcaca"/></linearGradient>
+ <pattern id="stripes" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#287f59"/><rect width="2" height="9" fill="#ffffff" opacity=".11"/></pattern>
+ <g id="eyes" stroke="#3e312e" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-12-2v3m24-3v3M-4 9q4 6 9 0"/><g fill="#ee9b90" stroke="none" opacity=".58"><ellipse cx="-18" cy="5" rx="5" ry="2.8"/><ellipse cx="18" cy="5" rx="5" ry="2.8"/></g></g>
+</defs>
+<rect width="360" height="728" fill="white"/>
+<rect x="7" y="8" width="346" height="276" rx="16" fill="url(#peach)"/>
+<g fill="#fff" text-anchor="start" stroke="white" stroke-width=".5"><text x="24" y="54" font-size="22">いますぐ始める</text><text x="22" y="102" font-size="43" letter-spacing="1">簡単副業</text></g>
+<path d="M285 111l-9 14 22-13c55-7 53-94-6-94-58 0-63 81-7 93Z" fill="#fff" stroke="#705457" stroke-width="1.2"/>
+<g font-size="14" fill="#16824e"><text x="291" y="56">LINEで</text><text x="291" y="76">カンタン</text><path d="M283 88q0-5 8-5t8 5v3q0 4-8 4l-4 3 1-3q-5-1-5-4z"/></g>
+<g stroke="#553c34" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">
+<path d="M251 284l-6-72q1-15 23-22h44q25 7 32 39l3 55" fill="#95cae5"/>
+<path d="M270 191l13 20 9-10 8 9 13-20-16-3-21 1Z" fill="#fff"/>
+<path d="M259 139q20-23 52-6 23 4 13 34c-2 16-24 30-39 27q-25-4-30-25-4-16 4-30Z" fill="#fff8ed"/>
+<path d="M254 167q-12-32 9-44l-9-6 21 1 8-8 4 9q22-8 39 16 9 10 1 31l-25-32q-27 20-43 16Z" fill="#684d3e"/>
+<path d="m299 124 18 16m-47-10-10 7m48-23 6 12" fill="none" stroke="#e9ccb1"/>
+<use href="#eyes" transform="translate(291 161) rotate(-5) scale(1.22)"/>
+<path d="M170 284l1-45q0-32 31-37l22-1q30 12 32 43l-3 40" fill="#f4a5b9"/>
+<path d="M173 192q-5-48 18-61 25-15 51 8 13 12 9 57l-14 9-59-4Z" fill="#775545"/>
+<path d="M181 163q18-6 28-21 10 15 34 23 9 35-30 37-35-4-32-39Z" fill="#fff9ee"/>
+<path d="M179 161q9-12 13-23m22-7 19 20m-28-17q-3 6-9 11" fill="none" stroke="#e6c6ab"/>
+<use href="#eyes" transform="translate(211 175) rotate(5) scale(1.05)"/>
+<path d="M229 213q26-6 33 17 3 15-16 38-9 9-21 2-14-8-14-33 0-16 18-24Z" fill="#fff3ac"/>
+<circle cx="236" cy="228" r="17" fill="#fff7ed"/>
+<use href="#eyes" transform="translate(236 228) rotate(13) scale(.51)"/>
+<path d="M230 214q0 6 3 6t4-6m3 0q1 4 5 5M181 244q5 14 35 9l6 13q-38 18-48-3M255 243q6 4-3 10l4 10q15-4 10-17" fill="#fff8ed"/>
+</g>
+<rect x="27" y="133" width="122" height="131" fill="#fff" rx="8"/>
+<g fill="#d45062"><text x="88" y="157" font-size="14">最大＋30万円</text><text x="88" y="175" font-size="14">安心副業人気</text><text x="87" y="218" font-size="48" letter-spacing="-2">No.1</text><rect x="40" width="96" y="229" height="22" rx="11"/>
+<text x="88" y="245" font-size="11.5" fill="#fff">0円スタート</text></g>
+<g fill="#cb5d6a"><text x="180" y="315" font-size="19">空いた時間にスマホだけで</text><text x="180" y="342" font-size="20">1日15分で不労所得をGET！</text></g>
+<rect y="360" width="360" height="174" fill="#ffadaf"/>
+<rect x="13" y="373" width="334" height="138" rx="5" fill="white"/>
+<g fill="#bf5160" text-anchor="start"><text x="28" y="406" font-size="18">初心者向けの説明</text><text x="28" y="433" font-size="23">無料の強調</text></g>
+<g stroke="#654e43" stroke-width="1.4" stroke-linejoin="round">
+<path d="M259 444q-10-55 24-54t31 55l-7 12-47-4Z" fill="#795747"/><path d="M263 418q12-3 24-17l23 19q0 21-22 23-27 2-25-25Z" fill="#fff8e9"/>
+<use href="#eyes" transform="translate(286 421) scale(.8)"/>
+<path d="M266 511l3-38-17 8-19-19 8-11 13 13 15-16 32-2q18 6 18 30l-2 35Z" fill="#a1abb1"/>
+<path d="M236 460q-17-21-9-20l6 4-2-9 8 9 4-4-2 13Z" fill="#fffaf4"/>
+<rect x="279" y="460" width="30" height="37" rx="2" fill="#b9d8ac"/>
+</g>
+<rect x="26" y="450" width="190" height="45" rx="8" fill="url(#stripes)"/>
+<text x="121" y="478" fill="white" font-size="14">LINE登録欄  ／  無効</text>
+<path d="M15 551H345" stroke="#969ca3" stroke-dasharray="4 3"/>
+<text x="180" y="576" font-size="13" fill="#654f48">別記事に残る手順の要約</text>
+<g fill="#fff2d6"><rect x="24" y="590" width="312" height="30" rx="4"/><rect x="24" y="625" width="312" height="30" rx="4"/><rect x="24" y="660" width="312" height="30" rx="4"/></g>
+<g fill="#a54448" font-size="14"><text x="180" y="610">LINE登録の案内</text><text x="180" y="645">短時間の作業を紹介</text><text x="180" y="680">入金の早さを強調</text></g>
+<rect y="702" width="360" height="26" fill="#24313d"/><text x="180" y="720" fill="#fff" font-size="11">検証用の推定図　｜　収益の裏付けなし</text>
+</svg>

@@ -11,7 +11,24 @@
 画像の権利は各権利者に帰属します。掲載した広告やサービスへの申込み、送金、個人情報の入力を受け付ける機能はありません。
 
 
+## 追加調査　2026年12月18日
+
+[ポータルの復元図](https://tnkkakuei3-design.github.io/zaitaku-work-report/screens.html) から各順位を選ぶと、見出しと配置を検証用に組み直した図を開けます。人物は図解です。参照画像はボタンを押したときに各掲載元から読み込みます。
+
+|番組の順位|掲載名|主な対応資料|
+|---|---|---|
+|1位|[ニモカノエ](https://tnkkakuei3-design.github.io/zaitaku-work-report/screens.html#rank1)|[2026年3月30日の表示を含む記事](https://fukugyo-check.jp/mail/)と[同じ図柄の別記事](https://sidejob-databank.jp/universe-trendtracker/)|
+|2位|[スキマ副業](https://tnkkakuei3-design.github.io/zaitaku-work-report/screens.html#rank2)|[4月2日表示の比較表と、3色の丸が続く2枚の画像](https://fukugyo-check.jp/shien/)|
+|3位|[ブラッシュ](https://tnkkakuei3-design.github.io/zaitaku-work-report/screens.html#rank3)|[3月31日表示の比較表](https://fukugyo-check.jp/editline/)、[4色の欄が映る別資料](https://tomiyaishii.com/2026/02/07/sumaho-hukugyou/)、[過去の例](https://perpetual-income01.com/ichigo-pem)|
+
+3枚の比較表は同一媒体に掲載された別資料です。当該ドメインの保存版や当時の遷移記録は取得できていません。3位は記事の中の画像にも食い違いがあり、図柄が近い上部だけを再現しました。
+
 ## 表示と資料
+
+[復元図をスマホ幅で表示](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html?screen)
+
+PDFとPNGは初版のままです。現在のページでは初版で仮置きした「ポイント」欄を取り除き、星の数は4月2日表示の資料に沿って推定しました。
+
 
 - [スマートフォン幅での表示確認](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html)（320 / 390 / 430 / 768 px、表示領域の幅が上限）
 - [縦長の復元図・PNG](https://tnkkakuei3-design.github.io/zaitaku-work-report/assets/reconstruction.png)

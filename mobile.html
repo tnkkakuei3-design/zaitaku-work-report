@@ -9,10 +9,14 @@
 *{box-sizing:border-box}body{margin:0;font:14px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:#192128;background:#e3e5e4}header{min-height:60px;padding:10px 4%;gap:12px;display:flex;align-items:center;flex-wrap:wrap;justify-content:center;background:#faf9f6;border-bottom:1px solid #c4cdd0}h1{font-size:15px;margin:0 auto 0 0}a{font-size:13px;color:inherit;text-underline-offset:4px;margin-left:auto}nav{display:flex;gap:4px}button{cursor:pointer;border-radius:5px;border:1px solid #b9c2c6;color:inherit;padding:8px;background:white;font:600 13px/1.35 ui-monospace,monospace}button[aria-pressed=true]{background:#192128;color:#fff}main{display:flex;justify-content:center;padding:16px 0 0}iframe{border:0;max-width:100%;display:block;background:white;box-shadow:0 4px 20px #01101a1f;border-radius:8px 8px 0 0;height:calc(100vh - 76px);height:calc(100dvh - 76px)}
 @media(max-width:630px){nav{order:3;flex-basis:100%;justify-content:center}main{padding-top:8px}iframe{height:calc(100dvh - 101px)}}@media(max-width:389px){button{font-size:12px;padding:6px}} 
 </style></head><body>
-<header><h1>スマホでの表示を確認</h1><nav aria-label="画面幅"><button type="button" value="320" aria-pressed="false">320px</button><button type="button" value="390" aria-pressed="true">390px</button><button type="button" value="430" aria-pressed="false">430px</button><button type="button" value="768" aria-pressed="false">768px</button></nav><a href="./">通常表示に戻る</a></header>
+<header><h1>スマホでの表示を確認</h1><nav aria-label="画面幅"><button type="button" value="320" aria-pressed="false">320px</button><button type="button" value="390" aria-pressed="true">390px</button><button type="button" value="430" aria-pressed="false">430px</button><button type="button" value="768" aria-pressed="false">768px</button></nav><a href="./" id="back">通常表示に戻る</a></header>
 <main><iframe width="390" height="844" title="在宅WORKの検証ページ" src="./index.html"></iframe></main>
 <script>
 const frame=document.querySelector('iframe'),choices=[...document.querySelectorAll('button')];
+if(new URL(location.href).searchParams.has('screen')){
+  frame.src = './screens.html';
+  document.getElementById('back').href = './screens.html';
+}
 function setWidth(active) {
   frame.width=active.value;
   choices.forEach(b=>b.setAttribute('aria-pressed',String(b===active)));
