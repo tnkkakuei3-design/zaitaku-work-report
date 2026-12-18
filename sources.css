@@ -1,0 +1,137 @@
+/* 被害者提供の画面と、ほかの資料の読み分け */
+.intro{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,48fr);gap:6%;align-items:center;padding-block:clamp(42px,5vw,72px)}
+.intro h1{font-size:clamp(33px,4vw,50px);line-height:1.42}
+.intro .lead{max-width:28em}
+.verdict{padding-top:20px;margin-top:22px;border-top:1px solid var(--edge);font-size:15px;color:#3e4d56}
+.verdict strong{color:var(--signal);display:block;font-size:16px}
+.specimen{border:1px solid #c6d2d2;background:white;border-radius:11px;overflow:hidden;box-shadow:0 7px 22px #152f3b07}
+.specimen figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 12px;padding:13px 26px;background:#20323e;color:white;font-size:14.5px;font-weight:700}
+.specimen figcaption span+span{color:#c3d6e1;font-size:12px}
+.fragment{padding:4px 26px 0}
+.event{display:grid;grid-template-columns:5rem 1fr;gap:19px;padding:20px 0;font-size:14.5px;line-height:1.7}
+.event+.event{border-top:1px solid #d5dfdf}
+.event small{display:block;color:#52646d;font:600 12px/1.6 "Hiragino Sans","Noto Sans JP",Meiryo,system-ui,sans-serif;letter-spacing:.03em}
+.event>time,.event>b{font:700 26px/1.2 var(--mono);letter-spacing:-.045em;color:var(--teal);border-right:1px solid #c9d6d4}
+.event>time{font-size:16px;color:#516473}
+.event>b small{margin-top:4px}
+.event h3{margin:5px 0;font-size:17px}
+.event p{margin-top:4px}
+.event p strong{color:var(--teal)}
+.event.current>b{color:var(--signal)}
+.event blockquote{margin:7px 0 9px;font-size:19px;font-weight:750;line-height:1.7;letter-spacing:0;text-wrap:pretty}
+.event blockquote:before{content:"「";margin-left:-.45em}
+.event blockquote:after{content:"」"}
+.legend{padding:15px 26px;background:#edf2f3;font-size:12.5px;color:#425565;line-height:1.75}
+.ref,.ext{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:.23em;text-decoration-color:#80aea5;text-decoration-thickness:1px}
+.ref{font-size:13px;display:inline-block;padding:0 .3em}
+.ext{font-size:13.5px;display:inline-block;padding:5px 0}
+.ext:hover,.ref:hover{color:var(--signal);text-decoration-color:currentColor}
+.side strong{font-weight:750}
+.qs article+article,.alt article+article{margin-top:27px;padding-top:27px;border-top:1px solid var(--edge)}
+.qs h3,.alt h3{font-size:clamp(19px,1.68vw,23px);line-height:1.55}
+.qs h3{display:flex;gap:14px;align-items:baseline}
+.qs h3 span{font:700 16px var(--mono);color:var(--signal)}
+.chapter .body p{font-size:15px;line-height:1.9;margin-top:10px}
+.chapter .body .sub{color:var(--dim);font-size:14px}
+.body blockquote{margin:16px 0;padding:15px 17px;background:#e8f1ef;border-left:3px solid var(--teal);font-size:17px;font-weight:700}
+cite{display:block;font-style:normal;font-size:12.7px;font-weight:450;margin:5px 0 0;color:#44575c}
+.paths{background:#fff;border-radius:8px;border:1px solid var(--edge);padding-inline:18px;margin:16px 0}
+.paths div{display:grid;grid-template-columns:6.2em 1fr;align-items:baseline;padding:15px 0;gap:10px}
+.paths div+div{border-top:1px dashed var(--edge)}
+.paths b{font-size:13px;color:var(--teal)}
+.paths i{color:var(--signal);font-style:normal}
+.chapter .paths p{font-size:14.5px;font-weight:650;margin:0}
+.reel{padding:0;list-style:none}
+.reel li{display:grid;grid-template-columns:25px 66px 1fr;gap:12px;padding:18px 0;border-top:1px solid #54616b;align-items:baseline}
+.reel li:first-child{border-top:none;padding-top:0}
+.reel span,.reel time{font:650 14px/1.3 var(--mono)}
+.reel time{color:#fff}
+.reel span{color:#b7c9d5;font-size:13px}
+.reel li.mark time,.reel li.mark span,.mark h3{color:#ffaf97}
+.reel h3{font-size:17px}
+.chapter .reel p{font-size:14px;color:#d7e3e8;margin-top:5px}
+.watch{margin-top:14px;display:flex;align-items:flex-start;flex-direction:column}
+.watch .ext{color:#ffd5c8;text-decoration-color:#ac7c71}
+.watch .ext:hover{color:white;text-decoration-color:white}
+.chapter .body .filmnote{border-top:1px solid #54616b;padding-top:18px;color:#e2e7ec;font-size:13px}
+.rowlinks{display:flex;gap:4px 16px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.rowlinks a{padding-block:7px;line-height:1.6}
+.tag{font-size:13px;color:#176861;font-weight:750;display:block;margin-bottom:4px}
+.small h3{font-size:19px}
+.archive{border-top:2px solid var(--ink)}
+.archive details{margin:0;border-width:0 0 1px}
+.archive summary{font-size:16px;padding-block:20px}
+.archive article{padding-block:16px;border-top:1px dashed #d4dbde}
+.archive h3{font-size:15px;line-height:1.65}
+.archive h3 b{font:750 14px var(--mono);margin-right:6px;color:var(--teal)}
+.chapter .archive .loc,.status{font-size:12.5px;margin-top:6px;color:var(--dim)}
+#ledger .next{margin-top:24px}
+.next .csv{font:700 14px var(--mono)}
+.finish{background:#e7efed;padding-block:40px}
+.finish h2{font-size:24px;margin-bottom:13px}
+.finish p{font-size:15px;max-width:52em;margin-top:8px}
+body:has(#answers:target,#answers :target) nav a[href="#answers"],
+body:has(#footage:target) nav a[href="#footage"],
+body:has(#compare:target,#registration:target) nav a[href="#compare"],
+body:has(#ledger:target) nav a[href="#ledger"]{border-color:#dc472c;color:var(--signal)}
+@media(min-width:801px){.chapter .side{position:sticky;top:85px;align-self:start}}
+@media(max-width:1000px){
+ .fragment{padding-inline:20px}
+ .specimen figcaption,.legend{padding-inline:20px}
+ .event{grid-template-columns:64px 1fr;gap:13px}
+ .event>b{font-size:22px}
+ .event blockquote{font-size:17px}
+ .intro{gap:4%}
+}
+@media(max-width:800px){
+ .intro{display:block;padding:28px 0 36px}
+ .intro h1{font-size:clamp(29px,8.65vw,42px);line-height:1.36}
+ .verdict{font-size:14px;padding-top:14px;margin-top:15px}
+ .verdict strong{font-size:15px}
+ .specimen{margin-top:20px}
+ .fragment{padding:0 17px}
+ .specimen figcaption,.legend{padding:11px 17px}
+ .event{grid-template-columns:58px 1fr;gap:13px;padding:15px 0;font-size:14px}
+ .event blockquote{font-size:17px}
+ .event>b{font-size:20px}
+ .event h3{font-size:16px}
+ .event>time{font-size:14px}
+ .chapter .body{margin-top:24px}
+ .chapter .body p,.finish p{font-size:14.5px}
+ .qs h3,.alt h3{font-size:18px}
+ .qs h3{gap:9px}
+ .qs h3 span{font-size:14px}
+ .qs article+article,.alt article+article{margin-top:22px;padding-top:22px}
+ .paths div{display:block;padding:12px 0}
+ .chapter .paths p{font-size:14px}
+ .body blockquote{font-size:16px;padding:12px 14px}
+ .reel h3{font-size:16px}
+ .reel li{grid-template-columns:24px 1fr;gap:6px 10px}
+ .reel li div{grid-column:1/-1}
+ .chapter .reel p{font-size:13.5px}
+ .archive summary{font-size:14px;padding-block:16px}
+ .finish h2{font-size:21px}
+ .finish{padding-block:31px}
+}
+@media(max-width:374px){
+ .event{grid-template-columns:48px 1fr;gap:9px}
+ .fragment{padding-inline:12px}
+ .specimen figcaption,.legend{padding-inline:12px}
+ .event>b{font-size:18px}
+ .event>time{font-size:12.5px}
+ .event small{font-size:11px}
+ .event h3{font-size:14px}
+ .event blockquote{font-size:16px}
+ .intro h1{font-size:clamp(27px,8.35vw,31px)}
+ .qs h3,.alt h3{font-size:17px}
+ .mast .back{font-size:11.8px}
+ .archive summary{font-size:13px}
+}
+@media print{
+ .chapter .side{position:static}
+ .intro{display:block;padding-block:22px}
+ .specimen{margin-top:20px;break-inside:avoid}
+ .specimen figcaption,.specimen figcaption span+span,.night .wrap *{background:white;color:#182933}
+ .reel li{break-inside:avoid}
+ .ref,.ext{color:#174e4a}
+}

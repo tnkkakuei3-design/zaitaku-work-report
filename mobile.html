@@ -14,7 +14,10 @@
 <script>
 const frame=document.querySelector('iframe'),choices=[...document.querySelectorAll('button')];
 const params = new URL(location.href).searchParams;
-if(params.has('line')){
+if(params.has('evidence')){
+  frame.src = './sources.html';
+  document.getElementById('back').href = './sources.html';
+} else if(params.has('line')){
   frame.src = './line.html';
   document.getElementById('back').href = './line.html';
 } else if(params.has('screen')){

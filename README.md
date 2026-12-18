@@ -6,7 +6,7 @@
 
 - 実画面は[番組の2分10秒付近](https://abema.tv/video/episode/89-98_s30_p241?resumeTime=130)に表示された部分です。
 - 復元図には推定を含みます。順位の下の文言、各掲載先からLINEへの経路、個別の運営者と事件との関係は確認できていません。
-- LINEの記録は番組の5分台に映った場面の要約です。
+- LINEの記録は番組の5分台と、同日朝のテレビ朝日「グッド！モーニング」の映像の要約・一部引用です。
 
 画像の権利は各権利者に帰属します。掲載した広告やサービスへの申込み、送金、個人情報の入力を受け付ける機能はありません。
 
@@ -27,10 +27,18 @@
 
 [登録後の記録](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html) では、番組の映像から読み取れる内容、佐賀県の女性への取材、逮捕・再逮捕の報道を分けて掲載しています。
 
-- [LINEの出品指示](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#messages) に出てくる「100点できました！」は相手が指定した返信例です。初版のPDF・PNGに載せた相手名は再確認できませんでした。
+- [LINEの出品指示](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#messages) に出てくる「100点できました！」は相手が指定した返信例です。出品指示の相手の表示名「ECパートナーサポート」は「グッド！モーニング」の画面で確認しました。
 - [通話履歴](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#calls) では、日付と長さの読める4件だけを集計。日付が見えない履歴は別欄に収録しています。
 - [保証料と送金](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#method) と [報道別の金額](https://tnkkakuei3-design.github.io/zaitaku-work-report/line.html#amounts) には、各記述の根拠へのリンクがあります。出品指示と送金の前後関係は不明です。
 - [スマホ幅で見る](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html?line)
+
+## 1月の返済日に関する返信　2026年12月18日追記
+
+[ABEMA以外の追加資料](https://tnkkakuei3-design.github.io/zaitaku-work-report/sources.html) には、10月8日朝の放送で読めたLINE、本人の証言、別の被害事例と類似広告の登録記録を区別して掲載しています。
+
+- 1月22日の出品指示の後、28日に本人側が最短の返済日を1月30日と伝えています。年の表示はなく、保証料の送金日は未確認です。
+- [出典と確認した範囲の一覧](https://tnkkakuei3-design.github.io/zaitaku-work-report/evidence.csv) は UTF-8 のCSVです。同じ取材の再掲載を別の証言とは数えていません。
+- [スマホ幅で追加資料を見る](https://tnkkakuei3-design.github.io/zaitaku-work-report/mobile.html?evidence)
 
 ## 表示と資料
 
